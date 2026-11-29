@@ -1,6 +1,6 @@
 ---
 name: tinia-agent-builder
-description: Design, write, test and create Tinia AI agents of any kind (sales/SDR, closer, qualification, support/customer service, scheduling, cart and payment recovery, collections, post-sale and repurchase, reception and triage) for any Tinia channel (WhatsApp by QR code or official API, Instagram Direct, Messenger, Telegram, website chat). Use whenever the user wants to create, improve, review, rewrite, translate or debug a Tinia agent or its prompt, instructions, persona, objections, hand-off rules or channel behavior, even if they only say "make me an attendant", "the bot answers badly" or "crie um agente".
+description: Design, write, test and create Tinia AI agents of any kind (sales/SDR, closer, qualification, support/customer service, scheduling, cart and payment recovery, collections, post-sale and repurchase, reception and triage) for any channel connected in Tinia. Use whenever the user wants to create, improve, review, rewrite, translate or debug a Tinia agent or its prompt, instructions, persona, objections, hand-off rules or channel behavior, even if they only say "make me an attendant", "the bot answers badly" or "crie um agente".
 ---
 
 # Build Tinia agents

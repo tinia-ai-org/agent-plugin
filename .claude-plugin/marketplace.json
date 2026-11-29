@@ -6,7 +6,7 @@
     {
       "name": "tinia",
       "source": "./tinia",
-      "description": "Set up and run Tinia (WhatsApp sales platform with AI agents and a CRM) from your AI assistant."
+      "description": "Connects your AI assistant to your Tinia account to set up lead capture, automations and draft agents, and to review the sales pipeline."
     }
   ]
 }
